@@ -1,0 +1,1 @@
+ROMarr is MIT licensed · [Report a problem](https://github.com/BlizzHacker/romarr/issues/new) · Detailed, release-tracked docs live in the repository's [docs folder](https://github.com/BlizzHacker/romarr/tree/main/docs).
